@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart</title>
+    <link rel="stylesheet" href="cart.css">
+    <style>
+        /* Basic styling for the empty cart message */
+        #empty-message {
+            color: #888;
+            font-style: italic;
+            display: none; /* Hidden by default */
+        }
+
+        /* Styling for the cart items */
+        #cart-items li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        /* Styling for the checkout button */
+        #checkout-btn {
+            background-color: #f98315;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        #checkout-btn:hover {
+            background-color: #218838;
+        }
+
+        /* Styling for the total price */
+        #total-price {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cart-container">
+        <h1>Shopping Cart</h1>
+        <a href="products.html" style="display: block; margin-bottom: 20px;">&larr; Continue Shopping</a>
+        <ul id="cart-items">
+            <!-- Items will be dynamically added here -->
+        </ul>
+        <p id="empty-message">Your cart is empty.</p>
+        <p id="total-price">Total: $<span id="total-amount">0.00</span></p>
+        <button id="checkout-btn">Checkout</button>
+    </div>
+
+    <script src="cart.js"></script>
+</body>
+</html>

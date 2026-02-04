@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jumia-Style Product Page</title>
+    <link rel="stylesheet" href="products.css">
+    <style>
+        .product img {
+            width: 300px; /* Set a fixed width */
+            height: 300px; /* Set a fixed height */
+            object-fit: cover; /* Ensure uniform size without distortion */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <script>
+            function increaseTextSize() {
+                document.body.style.fontSize = '1.2em';
+            }
+            function resetTextSize() {
+                document.body.style.fontSize = '1em';
+            }
+            function readAloud(text) {
+                let speech = new SpeechSynthesisUtterance(text);
+                window.speechSynthesis.speak(speech);
+            }
+            function readPage() {
+                let content = document.body.innerText;
+                readAloud(content);
+            }
+        </script>
+        <h1>J Kay Classics</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+        <button onclick="increaseTextSize()">Increase Text Size</button>
+        <button onclick="resetTextSize()">Reset Text Size</button>
+        <button onclick="readPage()">Read Page Aloud</button>
+    </header>
+
+    <main>
+        <section class="products">
+            <div class="product">
+                <img src="images/apple1.jpeg" alt="Product 1">
+                <h2>Airpods Pro Max Blue</h2>
+                <p>$700.00</p>
+                <button class="add-to-cart" data-product-id="1" data-product-name="Airpods Pro Max Blue" data-product-price="700.00">Add to Cart</button>
+            </div>
+            <div class="product">
+                <img src="images/apple2.jpeg" alt="Product 2">
+                <h2>iPhone 14 Pro Max Sea Blue 512GB</h2>
+                <p>$1,099.00</p>
+                <button class="add-to-cart" data-product-id="2" data-product-name="iPhone 14 Pro Max" data-product-price="1099.00">Add to Cart</button>
+            </div>
+            <div class="product">
+              <img src="images/apple3.jpeg" alt="Product 3">
+              <h2>Airpods Pro Max Black</h2>
+              <p>$700.00</p>
+              <button class="add-to-cart" data-product-id="3" data-product-name="Airpods Pro Max Black" data-product-price="700.00">Add to Cart</button>
+          </div>
+            <div class="product">
+                <img src="images/apple4.jpeg" alt="Product 4">
+                <h2>Apple iPad Air 14 256GB</h2>
+                <p>$850.00</p>
+                <button class="add-to-cart" data-product-id="4" data-product-name="Apple iPad Air 14 256GB" data-product-price="850.00">Add to Cart</button>
+            </div>
+            <!-- Repeat for other products -->
+        </section>
+        <section class="products">
+          <div class="product">
+              <img src="images/apple5.jpeg" alt="Product 5">
+              <h2>Apple iPhone 15 Gray 256GB</h2>
+              <p>$799.00</p>
+              <button class="add-to-cart" data-product-id="5" data-product-name="Apple iPhone 15 Gray 256GB" data-product-price="799.00">Add to Cart</button>
+          </div>
+          <div class="product">
+              <img src="images/apple6.jpeg" alt="Product 6">
+              <h2>iPhone 14 Pro Max Gray 256GB</h2>
+              <p>$1,099.00</p>
+              <button class="add-to-cart" data-product-id="6" data-product-name="Iphone 14 pro max 256GB" data-product-price="1099.00">Add to Cart</button>
+          </div>
+          <div class="product">
+            <img src="images/apple7.jpeg" alt="Product 7">
+            <h2>Apple Watch Series SE 44mm</h2>
+            <p>$500.00</p>
+            <button class="add-to-cart" data-product-id="7" data-product-name="Apple Watch Series SE" data-product-price="500.00">Add to Cart</button>
+        </div>
+          <div class="product">
+              <img src="images/apple8.jpeg" alt="Product 8">
+              <h2>iPhone 15 Pink 256GB</h2>
+              <p>$799.00</p>
+              <button class="add-to-cart" data-product-id="8" data-product-name="Iphone 15 256GB" data-product-price="799.00">Add to Cart</button>
+          </div>
+          <!-- Repeat for other products -->
+      </section>
+      <section class="products">
+        <div class="product">
+            <img src="images/apple9.jpeg" alt="Product 9">
+            <h2>iPhone 16 Sea Blue 1TB</h2>
+            <p>$1,000.00</p>
+            <button class="add-to-cart" data-product-id="9" data-product-name="iPhone 16" data-product-price="1000.00">Add to Cart</button>
+        </div>
+        <div class="product">
+            <img src="images/apple10.jpeg" alt="Product 10">
+            <h2>iPhone 15 Pro Max 512GB</h2>
+            <p>$1,299.00</p>
+            <button class="add-to-cart" data-product-id="10" data-product-name="iPhone 15 Pro Max" data-product-price="1299.00">Add to Cart</button>
+        </div>
+        <div class="product">
+          <img src="images/shoe1.jpeg" alt="Product 11">
+          <h2>Nike Air Jordan I</h2>
+          <p>$190.00</p>
+          <button class="add-to-cart" data-product-id="11" data-product-name="Nike AIR" data-product-price="190.00">Add to Cart</button>
+      </div>
+        <div class="product">
+            <img src="images/shoe2.jpeg" alt="Product 12">
+            <h2>Nike Air Force</h2>
+            <p>$120.00</p>
+            <button class="add-to-cart" data-product-id="12" data-product-name="Nike Air Force" data-product-price="120.00">Add to Cart</button>
+        </div>
+        <!-- Repeat for other products -->
+    </section>
+    <section class="products">
+      <div class="product">
+          <img src="images/shoe3.jpeg" alt="Product 13">
+          <h2>Louis Vuitton X</h2>
+          <p>$250.00</p>
+          <button class="add-to-cart" data-product-id="13" data-product-name="Louis Vuitton X" data-product-price="250.00">Add to Cart</button>
+      </div>
+      <div class="product">
+          <img src="images/shoe4.jpeg" alt="Product 14">
+          <h2>Nike Air Force</h2>
+          <p>$90.00</p>
+          <button class="add-to-cart" data-product-id="14" data-product-name="Nike Air Force" data-product-price="90.00">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/shoe5.jpeg" alt="Product 15">
+        <h2>Nike Air Jordan I</h2>
+        <p>$25.00</p>
+        <button class="add-to-cart" data-product-id="15" data-product-name="Nike Air Jordan I" data-product-price="25.00">Add to Cart</button>
+    </div>
+      <div class="product">
+          <img src="images/watch1.jpeg" alt="Product 16">
+          <h2>Binbond Men's Quartz</h2>
+          <p>$240.00</p>
+          <button class="add-to-cart" data-product-id="16" data-product-name="Binbond Men's Quartz" data-product-price="240.00">Add to Cart</button>
+      </div>
+      <!-- Repeat for other products -->
+  </section>
+  <section class="products">
+    <div class="product">
+        <img src="images/watch2.jpeg" alt="Product 17">
+        <h2>Rolex Cosmograph</h2>
+        <p>$4,000.00</p>
+        <button class="add-to-cart" data-product-id="17" data-product-name="Rolex Cosmograph" data-product-price="4000.00">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/watch3.jpeg" alt="Product 18">
+        <h2>NALACAL Mini Focus Men's Watch</h2>
+        <p>$48,000.00</p>
+        <button class="add-to-cart" data-product-id="18" data-product-name="NALACAL Mini Focus Men's Watch" data-product-price="25.00">Add to Cart</button>
+    </div>
+    <div class="product">
+      <img src="images/watch4.jpeg" alt="Product 19">
+      <h2>BENYAR Ogen</h2>
+      <p>$8,500.00</p>
+      <button class="add-to-cart" data-product-id="19" data-product-name="BENYAR Ogen" data-product-price="8500.00">Add to Cart</button>
+  </div>
+    <div class="product">
+        <img src="images/watch5.jpeg" alt="Product 20">
+        <h2>BENYAR Luxury</h2>
+        <p>$25,000.00</p>
+        <button class="add-to-cart" data-product-id="20" data-product-name="BENYAR Luxury" data-product-price="25000.00">Add to Cart</button>
+    </div>
+    <!-- Repeat for other products -->
+</section>
+<section class="products">
+  <div class="product">
+      <img src="images/car1.jpeg" alt="Product 21">
+      <h2>Mercedez AMG GLE</h2>
+      <p>$61,000.00</p>
+      <button class="add-to-cart" data-product-id="21" data-product-name="Mercedez AMG GLE" data-product-price="61000.00">Add to Cart</button>
+  </div>
+  <div class="product">
+      <img src="images/car2.jpeg" alt="Product 22">
+      <h2>BMW M8</h2>
+      <p>$71,540.00</p>
+      <button class="add-to-cart" data-product-id="22" data-product-name="BMW M8" data-product-price="71540.00">Add to Cart</button>
+  </div>
+  <div class="product">
+    <img src="images/car3.jpeg" alt="Product 23">
+    <h2>Rolls Royce Phantom</h2>
+    <p>$38,124</p>
+    <button class="add-to-cart" data-product-id="23" data-product-name="Rolls Royce Phantom" data-product-price="38124.00">Add to Cart</button>
+</div>
+  <div class="product">
+      <img src="images/car4.jpeg" alt="Product 24">
+      <h2>Mercedez AMG GT</h2>
+      <p>$80,600.00</p>
+      <button class="add-to-cart" data-product-id="24" data-product-name="Mercedez AMG GT" data-product-price="80600.00">Add to Cart</button>
+  </div>
+  <!-- Repeat for other products -->
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 J Kay Classics. All rights reserved.</p>
+        <div class="social-media">
+          <a href="https://facebook.com" target="_blank">
+              <img src="images/facebook.png" alt="Facebook">
+          </a>
+          <a href="https://x.com" target="_blank">
+              <img src="images/X.png" alt="X">
+          </a>
+          <a href="https://instagram.com" target="_blank">
+              <img src="images/icons8-instagram-logo-48.png" alt="Instagram">
+          </a>
+      </div>
+    </footer>
+
+    <!-- Link to cart.js -->
+    <script src="cart.js"></script>
+</body>
+</html>

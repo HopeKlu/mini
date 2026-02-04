@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="aboutus.css">
+</head>
+<script>
+    function increaseTextSize() {
+        document.body.style.fontSize = '1.2em';
+    }
+    function resetTextSize() {
+        document.body.style.fontSize = '1em';
+    }
+    function readAloud(text) {
+        let speech = new SpeechSynthesisUtterance(text);
+        window.speechSynthesis.speak(speech);
+    }
+    function readPage() {
+        let content = document.body.innerText;
+        readAloud(content);
+    }
+</script>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">J Kay Classics</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="aboutus.html" class="active">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </nav>
+    <button onclick="increaseTextSize()">Increase Text Size</button>
+        <button onclick="resetTextSize()">Reset Text Size</button>
+        <button onclick="readPage()">Read Page Aloud</button>
+
+    <!-- About Us Content -->
+    <div class="about-us-container">
+        <h1>About Us</h1>
+        <div class="team">
+            <div class="team-member">
+                <img src="images/CEO.jpg" alt="Team Member 1">
+                <h3>Brant</h3>
+                <p>CEO & Founder</p>
+            </div>
+            <div class="team-member">
+                <img src="images/CHRIS.jpg" alt="Team Member 2">
+                <h3>Rissy</h3>
+                <p>Chief Marketing Officer</p>
+            </div>
+            <div class="team-member">
+                <img src="images/SAM.jpg" alt="Team Member 3">
+                <h3>Sam</h3>
+                <p>Lead Developer</p>
+            </div>
+        </div>
+        <div class="about-text">
+            <h2>Our Story</h2>
+            <p>We started as a small team with a big dream. Our mission is to provide high-quality products and services to our customers. Over the years, we have grown into a trusted name in the industry, thanks to our dedication and hard work.</p>
+            <p>Our team is passionate about innovation and excellence. We believe in building long-lasting relationships with our clients and delivering solutions that exceed their expectations.</p>
+        </div>
+    </div>
+</body>
+</html>

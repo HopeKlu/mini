@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - My Store</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+
+<body>
+
+    <header>
+        <script>
+            function increaseTextSize() {
+                document.body.style.fontSize = '1.2em';
+            }
+            function resetTextSize() {
+                document.body.style.fontSize = '1em';
+            }
+            function readAloud(text) {
+                let speech = new SpeechSynthesisUtterance(text);
+                window.speechSynthesis.speak(speech);
+            }
+            function readPage() {
+                let content = document.body.innerText;
+                readAloud(content);
+            }
+        </script>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="contact.html">Contact</a></li>
+               
+            </ul>
+        </nav>
+        <button onclick="increaseTextSize()">Increase Text Size</button>
+        <button onclick="resetTextSize()">Reset Text Size</button>
+        <button onclick="readPage()">Read Page Aloud</button>
+    </header>
+
+    <!-- Background Video Section -->
+    <section class="video-section">
+        <video autoplay muted loop>
+            <source src="images/background.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay">
+            <h1>Welcome to J Kay Classics</h1>
+            <p>Discover amazing products and deals</p>
+            <a href="products.html" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature">
+            <img src="images/HAIQIN Official HQ-8509 Luxury Stainless Steel Mechanical Chronograph Men's Watch – Titanwise.jpeg" alt="Fast Delivery">
+            <h2>Fast Delivery</h2>
+            <p>Get your products delivered in record time.</p>
+        </div>
+
+        <div class="feature">
+            <img src="images/gown.jpeg" alt="Best Quality">
+            <h2>Best Quality</h2>
+            <p>We offer only the highest quality products.</p>
+        </div>
+
+        <div class="feature">
+            <img src="images/ring.jpeg" alt="Secure Payment">
+            <h2>Secure Payment</h2>
+            <p>Safe and secure payment methods for a hassle-free experience.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 My Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
